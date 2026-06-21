@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CARD */
+.card{
+    width: 100%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* SEARCH */
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: #ebfffc;
+    color: #555;
+    padding: 10px 15px;
+    height: 55px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.search button{
+    border: none;
+    outline: none;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    cursor: pointer;
+}
+
+.search button img{
+    width: 16px;
+}
+
+/* WEATHER */
+.weather{
+    display: none;
+    margin-top: 20px;
+}
+
+.weather-icon{
+    width: 40%;
+    max-width: 150px;
+    margin-top: 20px;
+}
+
+.weather h1{
+    font-size: 60px;
+    font-weight: 500;
+}
+
+.weather h2{
+    font-size: 35px;
+    font-weight: 400;
+}
+
+/* DETAILS */
+.details{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col img{
+    width: 35px;
+    margin-right: 10px;
+}
+
+.humidity, .wind{
+    font-size: 18px;
+}
+
+/* ERROR */
+.error{
+    display: none;
+    color: red;
+    margin-top: 10px;
+}
+
+/*  RESPONSIVE DESIGN */
+
+
+@media (max-width: 500px){
+
+    .card{
+        padding: 20px 15px;
+    }
+
+    .weather h1{
+        font-size: 45px;
+    }
+
+    .weather h2{
+        font-size: 25px;
+    }
+
+    .search input{
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .search button{
+        width: 45px;
+        height: 45px;
+    }
+
+    .details{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .weather-icon{
+        width: 50%;
+    }
+}
